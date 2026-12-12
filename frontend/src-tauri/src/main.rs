@@ -18,6 +18,7 @@ use tauri_plugin_store::StoreExt;
 const STORE_PATH: &str = "settings.json";
 const CLOSE_TO_TRAY_KEY: &str = "close_to_tray";
 
+#[cfg(any(feature = "ci", windows))]
 const ENDPOINTS: [(&str, &str, &str); 2] = [
     (
         "BACKEND",
